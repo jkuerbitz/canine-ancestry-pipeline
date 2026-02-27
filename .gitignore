@@ -1,0 +1,32 @@
+# Large binary data files
+data/
+Embark_Download/
+
+# PLINK temp files in root
+plink.*
+
+# Results binary/large files (keep PNGs and text)
+results/rfmix/output/
+results/rfmix/phased/
+results/rfmix/query/
+results/rfmix/reference/
+results/rfmix/genetic_maps/
+results/rfmix/chr/
+results/rfmix/*.hom
+results/rfmix/*.hom.indiv
+results/rfmix/*.hom.summary
+results/rfmix/*.hh
+results/popgen/*_samples.txt
+results/popgen/*_freq.*
+results/popgen/bub_geno.*
+
+# Conda/Python
+__pycache__/
+*.pyc
+.conda/
+
+# OS
+.DS_Store
+
+# Large docs
+*.docx
